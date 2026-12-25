@@ -1,0 +1,1326 @@
+[
+  {
+    "name": "Orbital 120MM HE Barrage",
+    "sequence": [
+      "D",
+      "D",
+      "S",
+      "A",
+      "D",
+      "S"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital 380MM HE Barrage",
+    "sequence": [
+      "D",
+      "S",
+      "W",
+      "W",
+      "A",
+      "S",
+      "S"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Airburst Strike",
+    "sequence": [
+      "D",
+      "D",
+      "D"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital EMS Strike",
+    "sequence": [
+      "D",
+      "D",
+      "A",
+      "S"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Gas Strike",
+    "sequence": [
+      "D",
+      "D",
+      "S",
+      "D"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Gatling Barrage",
+    "sequence": [
+      "D",
+      "S",
+      "A",
+      "W",
+      "W"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Laser",
+    "sequence": [
+      "D",
+      "S",
+      "W",
+      "D",
+      "S"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Napalm Barrage",
+    "sequence": [
+      "D",
+      "D",
+      "S",
+      "A",
+      "D",
+      "W"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Precision Strike",
+    "sequence": [
+      "D",
+      "D",
+      "W"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Railcannon Strike",
+    "sequence": [
+      "D",
+      "W",
+      "S",
+      "S",
+      "D"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Smoke Strike",
+    "sequence": [
+      "D",
+      "D",
+      "S",
+      "W"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Orbital Walking Barrage",
+    "sequence": [
+      "D",
+      "S",
+      "D",
+      "S",
+      "D",
+      "S"
+    ],
+    "type": "Orbital"
+  },
+  {
+    "name": "Buzzard Mini-Nuke Strike",
+    "sequence": [
+      "W",
+      "A",
+      "S",
+      "S",
+      "W",
+      "W"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Buzzard Napalm Barrage",
+    "sequence": [
+      "W",
+      "A",
+      "A",
+      "D",
+      "S",
+      "S"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle 110MM Rocket Pods",
+    "sequence": [
+      "W",
+      "D",
+      "W",
+      "A"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle 500KG Bomb",
+    "sequence": [
+      "W",
+      "D",
+      "S",
+      "S",
+      "S"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle Airstrike",
+    "sequence": [
+      "W",
+      "D",
+      "S",
+      "D"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle Cluster Bomb",
+    "sequence": [
+      "W",
+      "D",
+      "S",
+      "S",
+      "D"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle Gas Airstrike",
+    "sequence": [
+      "W",
+      "D",
+      "A",
+      "D"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle Napalm Airstrike",
+    "sequence": [
+      "W",
+      "D",
+      "S",
+      "W"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle Smoke Strike",
+    "sequence": [
+      "W",
+      "D",
+      "W",
+      "S"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "Eagle Strafing Run",
+    "sequence": [
+      "W",
+      "D",
+      "D"
+    ],
+    "type": "Eagle & Buzzard"
+  },
+  {
+    "name": "40-K Meltagun",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "A",
+      "A",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Airburst Rocket Launcher",
+    "sequence": [
+      "S",
+      "W",
+      "W",
+      "A",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "AMW-20 Apex",
+    "sequence": [
+      "S",
+      "A",
+      "A",
+      "W",
+      "S",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Anti-Materiel Rifle",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "W",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Arc Thrower",
+    "sequence": [
+      "S",
+      "D",
+      "S",
+      "W",
+      "A",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Autocannon",
+    "sequence": [
+      "S",
+      "A",
+      "S",
+      "W",
+      "W",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Bullet Storm",
+    "sequence": [
+      "S",
+      "A",
+      "S",
+      "D",
+      "W",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Commando",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "S",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "CQC-20",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "A",
+      "W"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Cremator",
+    "sequence": [
+      "S",
+      "S",
+      "D",
+      "S",
+      "W",
+      "W"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Defoliation Tool",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "D",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "DI-2 Shield Piercer",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "D",
+      "S",
+      "W"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "EAT-411",
+    "sequence": [
+      "S",
+      "S",
+      "A",
+      "W",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Epoch",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "A",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Expendable Anti-Tank",
+    "sequence": [
+      "S",
+      "S",
+      "A",
+      "W",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Expendable Napalm",
+    "sequence": [
+      "S",
+      "S",
+      "A",
+      "W",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Flamethrower",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "S",
+      "W"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "GL-28",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "A",
+      "W",
+      "W"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "GL-52 De-Escalator",
+    "sequence": [
+      "S",
+      "D",
+      "W",
+      "A",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Grenade Launcher",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "A",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Heavy Machine Gun",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "S",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "LAS-44 Nova",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "S",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Laser Cannon",
+    "sequence": [
+      "S",
+      "A",
+      "S",
+      "W",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Machine Gun",
+    "sequence": [
+      "S",
+      "A",
+      "S",
+      "W",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Maxigun",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "S",
+      "W",
+      "W"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "One True Flag",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "D",
+      "W"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Quasar Cannon",
+    "sequence": [
+      "S",
+      "S",
+      "W",
+      "A",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Railgun",
+    "sequence": [
+      "S",
+      "D",
+      "S",
+      "W",
+      "A",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Recoilless Rifle",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "D",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Spear",
+    "sequence": [
+      "S",
+      "S",
+      "W",
+      "S",
+      "S"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Speargun",
+    "sequence": [
+      "S",
+      "D",
+      "S",
+      "A",
+      "W",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "StA-X3 W.A.S.P. Launcher",
+    "sequence": [
+      "S",
+      "S",
+      "W",
+      "S",
+      "D"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Stalwart",
+    "sequence": [
+      "S",
+      "A",
+      "S",
+      "W",
+      "W",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Sterilizer",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "S",
+      "A"
+    ],
+    "type": "Support Weapons"
+  },
+  {
+    "name": "Ballistic Shield Backpack",
+    "sequence": [
+      "S",
+      "A",
+      "S",
+      "S",
+      "W",
+      "A"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Directional Shield",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "D",
+      "W",
+      "W"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Guard Dog",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "W",
+      "D",
+      "S"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Guard Dog Breath",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "W",
+      "D",
+      "W"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Guard Dog Hot Dog",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "W",
+      "A",
+      "A"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Guard Dog K-9",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "W",
+      "D",
+      "A"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Guard Dog Rover",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "W",
+      "D",
+      "D"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Hellbomb Portable",
+    "sequence": [
+      "S",
+      "D",
+      "W",
+      "W",
+      "W"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Hover Pack",
+    "sequence": [
+      "S",
+      "W",
+      "W",
+      "S",
+      "A",
+      "D"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Jump Pack",
+    "sequence": [
+      "S",
+      "W",
+      "W",
+      "S",
+      "W"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Shield Generator Pack",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "D",
+      "A",
+      "D"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Supply Pack",
+    "sequence": [
+      "S",
+      "A",
+      "S",
+      "W",
+      "W",
+      "S"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "Warp Pack",
+    "sequence": [
+      "S",
+      "A",
+      "D",
+      "S",
+      "A",
+      "D"
+    ],
+    "type": "Backpacks"
+  },
+  {
+    "name": "BOM-30 Stone Burner",
+    "sequence": [
+      "S",
+      "D",
+      "W",
+      "S",
+      "S"
+    ],
+    "type": "Utility"
+  },
+  {
+    "name": "C4 Pack",
+    "sequence": [
+      "S",
+      "D",
+      "W",
+      "W",
+      "D",
+      "W"
+    ],
+    "type": "Utility"
+  },
+  {
+    "name": "Solo Silo",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "S",
+      "S"
+    ],
+    "type": "Utility"
+  },
+  {
+    "name": "Bastion MK XVI",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "S",
+      "A",
+      "S",
+      "W",
+      "S",
+      "W"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Breakthrough Exosuit",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "A",
+      "D",
+      "S",
+      "W"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Emancipator Exosuit",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "W",
+      "A",
+      "S",
+      "W"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Fast Recon Vehicle",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "S",
+      "D",
+      "S",
+      "W"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Incinerator FRV",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "A",
+      "S",
+      "W",
+      "W"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Lumberer Exosuit",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "W",
+      "D",
+      "A",
+      "W"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Patriot Exosuit",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "W",
+      "A",
+      "S",
+      "S"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Supply FRV",
+    "sequence": [
+      "A",
+      "S",
+      "A",
+      "A",
+      "S",
+      "W",
+      "D"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "TD-110 Maelstrom",
+    "sequence": [
+      "A",
+      "S",
+      "D",
+      "S",
+      "A",
+      "S",
+      "W",
+      "A",
+      "D"
+    ],
+    "type": "Vehicles"
+  },
+  {
+    "name": "Autocannon Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "W",
+      "A",
+      "W"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "EMS Mortar Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "S",
+      "D"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Flame Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "S",
+      "W",
+      "W"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Gas Mortar Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "S",
+      "A"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Gatling Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "A"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Laser Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "S",
+      "W",
+      "D"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Machine Gun Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "D",
+      "W"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Mortar Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "D",
+      "S"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Rocket Sentry",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "D",
+      "A"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Tesla Tower",
+    "sequence": [
+      "S",
+      "W",
+      "D",
+      "W",
+      "A",
+      "D"
+    ],
+    "type": "Sentries"
+  },
+  {
+    "name": "Anti-Personnel Minefield",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "D"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "Anti-Tank Emplacement",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "D",
+      "D",
+      "D"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "Anti-Tank Mines",
+    "sequence": [
+      "S",
+      "A",
+      "W",
+      "W"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "Gas Mine",
+    "sequence": [
+      "S",
+      "A",
+      "A",
+      "D"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "Grenadier Battlement",
+    "sequence": [
+      "S",
+      "D",
+      "S",
+      "A",
+      "D"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "HMG Emplacement",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "D",
+      "D",
+      "A"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "Incendiary Mines",
+    "sequence": [
+      "S",
+      "A",
+      "A",
+      "S"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "Shield Generator Relay",
+    "sequence": [
+      "S",
+      "S",
+      "A",
+      "D",
+      "A",
+      "D"
+    ],
+    "type": "Emplacements & Mines"
+  },
+  {
+    "name": "Call In Super Destroyer",
+    "sequence": [
+      "W",
+      "W",
+      "S",
+      "S",
+      "A",
+      "D",
+      "A",
+      "D"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Cargo Container",
+    "sequence": [
+      "W",
+      "W",
+      "S",
+      "S",
+      "D",
+      "S"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Dark Fluid Vessel",
+    "sequence": [
+      "W",
+      "A",
+      "D",
+      "S",
+      "W",
+      "W"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Eagle Rearm",
+    "sequence": [
+      "W",
+      "W",
+      "A",
+      "W",
+      "D"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Hellbomb",
+    "sequence": [
+      "S",
+      "W",
+      "A",
+      "S",
+      "W",
+      "D",
+      "S",
+      "W"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Hive Breaker Drill",
+    "sequence": [
+      "A",
+      "W",
+      "S",
+      "D",
+      "S",
+      "S"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Orbital Illumination Flare",
+    "sequence": [
+      "D",
+      "D",
+      "A",
+      "A"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Prospecting Drill",
+    "sequence": [
+      "S",
+      "S",
+      "A",
+      "D",
+      "S",
+      "S"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Reinforce",
+    "sequence": [
+      "W",
+      "S",
+      "D",
+      "A",
+      "W"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Resupply",
+    "sequence": [
+      "S",
+      "S",
+      "W",
+      "D"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "SEAF Artillery",
+    "sequence": [
+      "D",
+      "W",
+      "W",
+      "S"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Seismic Probe",
+    "sequence": [
+      "W",
+      "W",
+      "A",
+      "D",
+      "S",
+      "S"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "SOS Beacon",
+    "sequence": [
+      "W",
+      "S",
+      "D",
+      "W"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "SSSD Delivery",
+    "sequence": [
+      "S",
+      "S",
+      "S",
+      "W",
+      "W"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Super Earth Flag",
+    "sequence": [
+      "S",
+      "W",
+      "S",
+      "W"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Tectonic Drill",
+    "sequence": [
+      "W",
+      "S",
+      "W",
+      "S",
+      "W",
+      "S"
+    ],
+    "type": "Mission & Common"
+  },
+  {
+    "name": "Upload Data",
+    "sequence": [
+      "A",
+      "D",
+      "W",
+      "W",
+      "W"
+    ],
+    "type": "Mission & Common"
+  }
+]
